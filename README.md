@@ -15,4 +15,6 @@ python3 main.py
 ```
 
 Writes the line to `$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output/entry.txt`).
-Standard library only, deterministic, no network or model calls.
+Standard library only, deterministic, no network or model calls. The excuse
+blames an alarm clock in couples therapy that chose the silent treatment —
+fresh, relatable, and easy to say out loud.

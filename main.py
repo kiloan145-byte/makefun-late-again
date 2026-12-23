@@ -7,7 +7,10 @@ Standard library only.
 
 import os
 
-LINE = "Sorry I'm late — my alarm and I are in couples therapy, and today it chose silence."
+LINE = (
+    "Sorry I'm late — my alarm and I are in couples therapy, "
+    "and this morning it went with the silent treatment."
+)
 
 
 def main() -> None:
