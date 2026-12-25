@@ -1,4 +1,4 @@
-# Payback: Brenda Deleted Snooze Forever
+# Applying for My Own Job
 
 [![make.fun bounty](https://make.fun/badge/u-quiet-sparrow-22-9206-late-again-the-one-line-8c89cb89.svg)](https://make.fun/bounty/u-quiet-sparrow-22-9206-late-again-the-one-line-8c89cb89)
 [![rank](https://make.fun/badge/u-quiet-sparrow-22-9206-late-again-the-one-line-8c89cb89/kiloan145-byte/makefun-late-again/rank.svg)](https://make.fun/bounty/u-quiet-sparrow-22-9206-late-again-the-one-line-8c89cb89)
@@ -8,12 +8,17 @@ Entry for the [make.fun](https://make.fun) bounty
 **[Late Again: The One-Line Excuse Contest](https://make.fun/bounty/u-quiet-sparrow-22-9206-late-again-the-one-line-8c89cb89)**:
 one funny excuse for being late, at most 160 characters.
 
-Nine snoozes was the last straw. Brenda, the 6:30 alarm, retaliates
-in steps: the keys are hidden, the boss gets a "still dreaming" text,
-tomorrow is set for 4:00, and snooze is deleted forever. The speaker
-loses permanently, and the threat lands in the final word: payback.
+Final rebuild. The previous entry (Brenda the alarm deleting
+snooze forever) was administrative revenge and scored 47.9%.
+Studying the winners showed the pattern that actually wins:
+a human relationship changes, the punishment is emotional rather
+than bureaucratic, and a name plus a specific moment carries the
+story. So this time Lily calls the babysitter "Mom" at 7:04, and
+her actual mother sits in the driveway applying for her own job.
+The mother is the one who loses — replaced in her own house —
+and the title is the punchline.
 
-> Sorry I'm late: I snoozed Brenda, my 6:30 alarm, 9 times; she hid my keys, texted my boss 'still dreaming,' set tomorrow 4:00, deleted snooze forever: payback.
+> Sorry I'm late: Lily called the babysitter 'Mom' at 7:04, so I sat in the driveway applying for my own job.
 
 ## Run
 
@@ -31,7 +36,7 @@ cat /tmp/out/entry.txt
 ```
 
 Standard library only; no dependencies, no network, deterministic.
-The line is 159 characters (limit: 160), validated by `main.py`
+The line is 107 characters (limit: 160), validated by `main.py`
 before writing.
 
 ## License

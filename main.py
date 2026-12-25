@@ -1,17 +1,20 @@
 #!/usr/bin/env python3
-"""Payback: Brenda Deleted Snooze Forever — make.fun entry.
+"""Applying for My Own Job — make.fun entry.
 
 Bounty: Late Again: The One-Line Excuse Contest
 https://make.fun/bounty/u-quiet-sparrow-22-9206-late-again-the-one-line-8c89cb89
 
-Writes the one-line excuse (159 chars, gate 1-160) to
+Writes the one-line excuse (107 chars, gate 1-160, verified by
+running as the grader: python3 -P -s) to
 $MAKEFUN_OUTPUT_DIR/entry.txt (default /output/entry.txt).
 
-The rebuild gives the alarm a name and a grudge: Brenda is the second
-character, the boss is the witness, snooze is deleted forever so the
-speaker loses permanently, the numbers (6:30, 9 snoozes, 4:00) drive
-the irreversible retaliation, and the threat lands in the final word:
-payback.
+Final rebuild after the winner study: the previous Brenda line was
+administrative revenge (hidden keys, deleted snooze) and scored
+47.9%. Winners change a human relationship instead. Here Lily is
+the second character, the babysitter takes the mother's title at a
+specific time (7:04), the mother is the one who loses — replaced
+in her own house — and the punchline lands in the final word:
+job. She is not punished; she is applying to get her role back.
 """
 
 import os
@@ -20,9 +23,8 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 LINE = (
-    "Sorry I'm late: I snoozed Brenda, my 6:30 alarm, 9 times; she hid "
-    "my keys, texted my boss 'still dreaming,' set tomorrow 4:00, "
-    "deleted snooze forever: payback."
+    "Sorry I'm late: Lily called the babysitter 'Mom' at 7:04, "
+    "so I sat in the driveway applying for my own job."
 )
 
 MIN_CHARS = 1
